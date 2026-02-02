@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\692a57d71c1b8814b7cb69447595d441\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{DFDD0D8A-0DBA-3BFB-B130-73B22045FA2A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

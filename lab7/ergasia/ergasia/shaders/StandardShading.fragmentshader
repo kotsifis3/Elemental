@@ -1,0 +1,214 @@
+#version 330 core
+
+// Interpolated values from the vertex shaders
+in vec3 vertex_position_worldspace;
+in vec3 vertex_position_cameraspace;
+in vec3 vertex_normal_cameraspace;
+in vec4 vertex_position_lightspace;
+in vec2 vertex_UV;
+in vec2 lavaFlow;
+in float lava;
+
+uniform int useTexture = 0;
+uniform sampler2D diffuseColorSampler;
+uniform sampler2D specularColorSampler;
+uniform sampler2D shadowMapSampler;
+uniform mat4 V;
+uniform int isLava;
+
+
+
+
+
+uniform sampler2D dudvSampler;         // DuDv map
+uniform float time;
+
+
+// Phong
+// light properties
+struct Light {
+    vec4 La;
+    vec4 Ld;
+    vec4 Ls;
+    vec3 lightPosition_worldspace;
+    float power;
+};
+uniform Light light;
+
+// materials
+struct Material {
+    vec4 Ka;
+    vec4 Kd;
+    vec4 Ks;
+    float Ns;
+};
+uniform Material mtl = Material(
+    vec4(0.24725, 0.1995, 0.0745, 1),
+    vec4(0.75164, 0.60648, 0.22648, 1),
+    vec4(0.628281, 0.555802, 0.366065, 1),
+    51.2f
+);
+
+// Output data
+out vec4 fragmentColor;
+
+void phong(float visibility);
+float ShadowCalculation(vec4 fragPositionLightspace, sampler2D shadowMap);
+
+void main() {
+
+   if (isLava == 1 && lava < 0.00002)
+    discard;
+
+    float shadow = ShadowCalculation(vertex_position_lightspace, shadowMapSampler);
+    float visibility = 1.0 - shadow;
+
+    phong(visibility);
+}
+
+void phong(float visibility) {
+    vec4 _Ks = mtl.Ks;
+    vec4 _Kd = mtl.Kd;
+    vec4 _Ka = mtl.Ka;
+    float _Ns = mtl.Ns;
+    // use texture for materials
+  if (useTexture == 1) {
+
+    if (isLava == 1) {
+
+
+    vec2 lavaUV = vertex_UV;
+
+    float flowSpeed = 0.015;
+    float distortionStrength = 0.04;
+
+    // Direction-aware flow
+    vec2 flowDir = lavaFlow;
+float len = length(flowDir);
+if (len < 0.01)
+    flowDir = vec2(1.0, 0.0);
+else
+    flowDir /= len;
+
+
+    // ---------- FIRST DUDV LAYER ----------
+    vec2 dudvUV1 = lavaUV - flowDir * time * flowSpeed;
+    vec2 distortion1 = texture(dudvSampler, dudvUV1).rg * 2.0 - 1.0;
+    lavaUV += distortion1 * distortionStrength;
+
+    // ---------- SECOND DUDV LAYER (slower, smaller) ----------
+    vec2 dudvUV2 = lavaUV - flowDir * time * flowSpeed * 0.4;
+    vec2 distortion2 = texture(dudvSampler, dudvUV2).rg * 2.0 - 1.0;
+    lavaUV += distortion2 * (distortionStrength * 0.5);
+
+    // Sample lava texture
+    vec3 lavaColor = texture(diffuseColorSampler, lavaUV).rgb;
+
+    // Emissive boost
+    //lavaColor *= 1.4;
+    // Emissive boost proportional to lava height
+float visualLavaScale = 2.0; // same as in C++
+float glowStrength = clamp(lava * visualLavaScale * 5.0, 0.0, 1.0);
+lavaColor *= 1.0 + glowStrength;  // stronger glow for thicker lava
+
+    _Kd = vec4(lavaColor, 1.0);
+    _Ks = vec4(0.0);
+    _Ka = vec4(0.15, 0.05, 0.02, 1.0);
+    _Ns = 1.0;
+    }
+    else {
+            // ===== TERRAIN TEXTURE =====
+            vec3 albedo = texture(diffuseColorSampler, vertex_UV).rgb;
+            _Kd = vec4(albedo, 1.0);
+        }
+}
+
+
+    // model ambient intensity (Ia)
+    vec4 Ia = light.La * _Ka;
+
+    // model diffuse intensity (Id)
+    vec3 N = normalize(vertex_normal_cameraspace);
+    vec3 L = normalize((V * vec4(light.lightPosition_worldspace, 1)).xyz
+        - vertex_position_cameraspace);
+    float cosTheta = clamp(dot(L, N), 0, 1);
+    vec4 Id = light.Ld * _Kd * cosTheta * visibility;
+
+    // model specular intensity (Is)
+    vec3 R = reflect(-L, N);
+    vec3 E = normalize(- vertex_position_cameraspace);
+    float cosAlpha = clamp(dot(E, R), 0, 1);
+    float specular_factor = pow(cosAlpha, _Ns);
+    vec4 Is = light.Ls * _Ks * specular_factor * visibility;
+
+    //model the light distance effect
+    float distance = length(light.lightPosition_worldspace
+        - vertex_position_worldspace);
+    float distance_sq = distance * distance;
+
+    // final fragment color
+    fragmentColor = vec4(
+        Ia +
+        Id * light.power / distance_sq +
+        Is * light.power / distance_sq);
+}
+
+
+float ShadowCalculation(vec4 fragPositionLightspace,sampler2D shadowMap) {
+    // Given the position of a fragment in lightspace coordinates
+    // We sample the depth buffer to see whether or not the fragment is shadowed
+    
+    float shadow;
+
+    // Task 4.3
+    //
+    // Perspective devide to bring coordinates in range[-1, 1]
+    vec3 projCoords = fragPositionLightspace.xyz/ fragPositionLightspace.w;
+
+    // Since the depth map values are in range[0, 1]
+    projCoords = 0.5 * projCoords + 0.5;
+
+    // Sampling the closest point in this position from the depth map
+    // REMINDER: Since we are in lightspace coordinates,
+    //           the z parameter is the depth from the camera
+    float closestDepth = texture(shadowMap, projCoords.xy).r;
+
+    // Then we get the depth of the current fragment
+    float currentDepth = projCoords.z;
+
+    // If the current fragment is farther than the closest point, the fragment is shadowed
+    shadow = (currentDepth > closestDepth)? 1.0: 0.0;
+    ///
+
+    // Task 4.4
+    // Correcting the quantization problem
+    float bias = 0.08;
+    shadow = (currentDepth > closestDepth + bias)? 1.0: 0.0;
+        
+
+    // Task 4.6 Make the shadow edges more realistic
+    //
+    shadow = 0.0;
+    vec2 depthMap_dimensions = textureSize(shadowMap, 0);
+    vec2 texelSize = 1.0 / depthMap_dimensions;
+    for(int x = -1; x <= 1; x++ ){
+        for(int y = -1; y <= 1; y++ ){
+            float pcfDepth = texture(shadowMap, projCoords.xy + vec2(x, y) * texelSize).r;
+            shadow += currentDepth - bias > pcfDepth ? 1.0 : 0.0;
+        }
+    }
+    shadow /= 5.0;
+    //
+
+
+    // Task 4.5
+    //
+    if(projCoords.z > 1)
+        shadow = 0.0;
+    //*/
+
+
+    return shadow;
+
+}
+

@@ -1,0 +1,457 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{7F59E39A-9C62-3199-B521-87F6D0C66001}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>Elemental</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">ergasia.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">ergasia</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">ergasia.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">ergasia</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">ergasia.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">ergasia</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">ergasia.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">ergasia</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include\GLFW;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glm-0.9.7.1;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glew-1.13.0\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\Simple-OpenGL-Image-Library\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyxml2\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyobjloader\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\.;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;TW_STATIC;TW_NO_LIB_PRAGMA;TW_NO_DIRECT3D;GLEW_STATIC;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;TW_STATIC;TW_NO_LIB_PRAGMA;TW_NO_DIRECT3D;GLEW_STATIC;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include\GLFW;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glm-0.9.7.1;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glew-1.13.0\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\Simple-OpenGL-Image-Library\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyxml2\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyobjloader\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\.;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include\GLFW;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glm-0.9.7.1;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glew-1.13.0\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\Simple-OpenGL-Image-Library\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyxml2\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyobjloader\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\.;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/$(Configuration)/ergasia.exe" "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/ergasia/"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>opengl32.lib;glu32.lib;external\glfw-3.2.1\src\Debug\glfw3_d.lib;external\Debug\GLEW_1130_d.lib;external\Simple-OpenGL-Image-Library\Debug\SOIL_d.lib;external\Debug\TINYXML2_d.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/Debug/ergasia.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/Debug/ergasia.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include\GLFW;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glm-0.9.7.1;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glew-1.13.0\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\Simple-OpenGL-Image-Library\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyxml2\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyobjloader\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\.;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;TW_STATIC;TW_NO_LIB_PRAGMA;TW_NO_DIRECT3D;GLEW_STATIC;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;TW_STATIC;TW_NO_LIB_PRAGMA;TW_NO_DIRECT3D;GLEW_STATIC;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include\GLFW;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glm-0.9.7.1;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glew-1.13.0\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\Simple-OpenGL-Image-Library\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyxml2\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyobjloader\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\.;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include\GLFW;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glm-0.9.7.1;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glew-1.13.0\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\Simple-OpenGL-Image-Library\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyxml2\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyobjloader\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\.;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/$(Configuration)/ergasia.exe" "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/ergasia/"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>opengl32.lib;glu32.lib;external\glfw-3.2.1\src\Release\glfw3_r.lib;external\Release\GLEW_1130_r.lib;external\Simple-OpenGL-Image-Library\Release\SOIL_r.lib;external\Release\TINYXML2_r.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/Release/ergasia.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/Release/ergasia.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include\GLFW;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glm-0.9.7.1;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glew-1.13.0\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\Simple-OpenGL-Image-Library\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyxml2\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyobjloader\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\.;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;TW_STATIC;TW_NO_LIB_PRAGMA;TW_NO_DIRECT3D;GLEW_STATIC;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;TW_STATIC;TW_NO_LIB_PRAGMA;TW_NO_DIRECT3D;GLEW_STATIC;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include\GLFW;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glm-0.9.7.1;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glew-1.13.0\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\Simple-OpenGL-Image-Library\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyxml2\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyobjloader\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\.;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include\GLFW;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glm-0.9.7.1;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glew-1.13.0\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\Simple-OpenGL-Image-Library\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyxml2\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyobjloader\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\.;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/$(Configuration)/ergasia.exe" "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/ergasia/"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>opengl32.lib;glu32.lib;external\glfw-3.2.1\src\MinSizeRel\glfw3_mr.lib;external\MinSizeRel\GLEW_1130_mr.lib;external\Simple-OpenGL-Image-Library\MinSizeRel\SOIL_mr.lib;external\MinSizeRel\TINYXML2_mr.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/MinSizeRel/ergasia.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/MinSizeRel/ergasia.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include\GLFW;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glm-0.9.7.1;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glew-1.13.0\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\Simple-OpenGL-Image-Library\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyxml2\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyobjloader\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\.;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;TW_STATIC;TW_NO_LIB_PRAGMA;TW_NO_DIRECT3D;GLEW_STATIC;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;TW_STATIC;TW_NO_LIB_PRAGMA;TW_NO_DIRECT3D;GLEW_STATIC;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include\GLFW;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glm-0.9.7.1;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glew-1.13.0\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\Simple-OpenGL-Image-Library\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyxml2\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyobjloader\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\.;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include\GLFW;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glm-0.9.7.1;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glew-1.13.0\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\Simple-OpenGL-Image-Library\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyxml2\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\tinyobjloader\include;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\.;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\glfw-3.2.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/$(Configuration)/ergasia.exe" "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/ergasia/"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>opengl32.lib;glu32.lib;external\glfw-3.2.1\src\RelWithDebInfo\glfw3_rd.lib;external\RelWithDebInfo\GLEW_1130_rd.lib;external\Simple-OpenGL-Image-Library\RelWithDebInfo\SOIL_rd.lib;external\RelWithDebInfo\TINYXML2_rd.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/RelWithDebInfo/ergasia.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/RelWithDebInfo/ergasia.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia" "-BC:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build" --check-stamp-file "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CTest.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CTestTargets.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CTestUseLaunchers.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\DartConfiguration.tcl.in;C:\Program Files\CMake\share\cmake-3.31\Modules\FindOpenGL.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeCCompiler.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeCXXCompiler.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeRCCompiler.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeSystem.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\CleanDirectoryList.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\CreateLaunchers.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\ListCombinations.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\MSVCMultipleProcessCompile.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\launcher-templates\targetlauncher.cmd.in;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\launcher-templates\vcxproj.user.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia" "-BC:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build" --check-stamp-file "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CTest.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CTestTargets.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CTestUseLaunchers.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\DartConfiguration.tcl.in;C:\Program Files\CMake\share\cmake-3.31\Modules\FindOpenGL.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeCCompiler.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeCXXCompiler.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeRCCompiler.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeSystem.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\CleanDirectoryList.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\CreateLaunchers.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\ListCombinations.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\MSVCMultipleProcessCompile.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\launcher-templates\targetlauncher.cmd.in;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\launcher-templates\vcxproj.user.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia" "-BC:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build" --check-stamp-file "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CTest.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CTestTargets.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CTestUseLaunchers.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\DartConfiguration.tcl.in;C:\Program Files\CMake\share\cmake-3.31\Modules\FindOpenGL.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeCCompiler.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeCXXCompiler.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeRCCompiler.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeSystem.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\CleanDirectoryList.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\CreateLaunchers.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\ListCombinations.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\MSVCMultipleProcessCompile.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\launcher-templates\targetlauncher.cmd.in;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\launcher-templates\vcxproj.user.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia" "-BC:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build" --check-stamp-file "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CTest.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CTestTargets.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CTestUseLaunchers.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\DartConfiguration.tcl.in;C:\Program Files\CMake\share\cmake-3.31\Modules\FindOpenGL.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeCCompiler.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeCXXCompiler.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeRCCompiler.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\3.31.9\CMakeSystem.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\CleanDirectoryList.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\CreateLaunchers.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\ListCombinations.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\MSVCMultipleProcessCompile.cmake;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\launcher-templates\targetlauncher.cmd.in;C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\external\rpavlik-cmake-modules-fe2273\launcher-templates\vcxproj.user.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\main.cpp" />
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\RigidBody.cpp" />
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\RigidBody.h" />
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Cube.cpp" />
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Cube.h" />
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Sphere.cpp" />
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Sphere.h" />
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Box.cpp" />
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Box.h" />
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\MassSpringDamper.cpp" />
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\MassSpringDamper.h" />
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Collision.cpp" />
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Collision.h" />
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Volcano.cpp" />
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Volcano.h" />
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\util.cpp" />
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\util.h" />
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\shader.cpp" />
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\shader.h" />
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\camera.cpp" />
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\camera.h" />
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\model.cpp" />
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\model.h" />
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\texture.cpp" />
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\texture.h" />
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\StandardShading.fragmentshader">
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\StandardShading.vertexshader">
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\Depth.fragmentshader">
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\Depth.vertexshader">
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\Skybox.fragmentshader">
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\Skybox.vertexshader">
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\ShadowMapping.fragmentshader">
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\ShadowMapping.vertexshader">
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\PostProcess.vertexshader">
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\PostProcess.fragmentshader">
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\ZERO_CHECK.vcxproj">
+      <Project>{8589206C-9F11-30EC-964A-1466FDE081E5}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\external\GLEW_1130.vcxproj">
+      <Project>{8D8EB99A-B244-3349-A1DF-66C8A621771B}</Project>
+      <Name>GLEW_1130</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\external\Simple-OpenGL-Image-Library\SOIL.vcxproj">
+      <Project>{43EF3E6E-DC6D-3968-A8AE-AE58E6857BD6}</Project>
+      <Name>SOIL</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\external\TINYXML2.vcxproj">
+      <Project>{C22B5FE9-9736-3023-BF61-FDE802805F51}</Project>
+      <Name>TINYXML2</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\build\external\glfw-3.2.1\src\glfw.vcxproj">
+      <Project>{792170BB-44B1-32B3-970E-24CC099F912B}</Project>
+      <Name>glfw</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

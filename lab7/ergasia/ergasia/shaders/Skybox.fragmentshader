@@ -1,0 +1,35 @@
+#version 330 core
+in vec3 TexCoords;
+out vec4 FragColor;
+
+uniform samplerCube skybox;
+
+// 3D hash — critical for uniform star distribution
+float hash3(vec3 p)
+{
+    p = fract(p * 0.3183099 + vec3(0.1, 0.2, 0.3));
+    p *= 17.0;
+    return fract(p.x * p.y * p.z * (p.x + p.y + p.z));
+}
+
+void main()
+{
+    vec3 dir = normalize(TexCoords);
+
+    // Base sky color
+    vec3 color = texture(skybox, dir).rgb;
+
+    // Only above horizon
+    float skyMask = step(-0.2, dir.y);
+
+    // Star generation (FULLY 3D)
+    float n = hash3(dir * 8000.0);   // density
+    float star = step(0.998, n);     // size
+
+    // Pure white stars
+    vec3 stars = star * vec3(1.0);
+
+    color += stars * skyMask;
+
+    FragColor = vec4(color, 1.0);
+}

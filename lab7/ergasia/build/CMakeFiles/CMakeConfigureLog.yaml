@@ -1,0 +1,454 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.14.23+b0019275e for .NET Framework
+      Build started 4/12/2025 6:06:04 ΞΌΞΌ.
+      
+      Project "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\3.31.9\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\3.31.9\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      Done Building Project "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\3.31.9\\CompilerIdC\\CompilerIdC.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:00.55
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/3.31.9/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.14.23+b0019275e for .NET Framework
+      Build started 4/12/2025 6:06:05 ΞΌΞΌ.
+      
+      Project "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\3.31.9\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\3.31.9\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      Done Building Project "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\3.31.9\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:00.55
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/3.31.9/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-zmohhn"
+      binary: "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-zmohhn"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-zmohhn'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_d0a1e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.23+b0019275e for .NET Framework
+        Build started 4/12/2025 6:06:06 ΞΌΞΌ.
+        
+        Project "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zmohhn\\cmTC_d0a1e.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_d0a1e.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zmohhn\\Debug\\".
+          Creating directory "cmTC_d0a1e.dir\\Debug\\cmTC_d0a1e.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_d0a1e.dir\\Debug\\cmTC_d0a1e.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_d0a1e.dir\\Debug\\cmTC_d0a1e.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_d0a1e.dir\\Debug\\\\" /Fd"cmTC_d0a1e.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.31\\Modules\\CMakeCCompilerABI.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35217 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_d0a1e.dir\\Debug\\\\" /Fd"cmTC_d0a1e.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.31\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zmohhn\\Debug\\cmTC_d0a1e.exe" /INCREMENTAL /ILK:"cmTC_d0a1e.dir\\Debug\\cmTC_d0a1e.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-zmohhn/Debug/cmTC_d0a1e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-zmohhn/Debug/cmTC_d0a1e.lib" /MACHINE:X64  /machine:x64 cmTC_d0a1e.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_d0a1e.vcxproj -> C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zmohhn\\Debug\\cmTC_d0a1e.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_d0a1e.dir\\Debug\\cmTC_d0a1e.tlog\\unsuccessfulbuild".
+          Touching "cmTC_d0a1e.dir\\Debug\\cmTC_d0a1e.tlog\\cmTC_d0a1e.lastbuildstate".
+        Done Building Project "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zmohhn\\cmTC_d0a1e.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.53
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35217.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-9rrywc"
+      binary: "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-9rrywc"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-9rrywc'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_978ba.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.23+b0019275e for .NET Framework
+        Build started 4/12/2025 6:06:07 ΞΌΞΌ.
+        
+        Project "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9rrywc\\cmTC_978ba.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_978ba.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9rrywc\\Debug\\".
+          Creating directory "cmTC_978ba.dir\\Debug\\cmTC_978ba.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_978ba.dir\\Debug\\cmTC_978ba.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_978ba.dir\\Debug\\cmTC_978ba.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_978ba.dir\\Debug\\\\" /Fd"cmTC_978ba.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.31\\Modules\\CMakeCXXCompilerABI.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35217 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_978ba.dir\\Debug\\\\" /Fd"cmTC_978ba.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.31\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9rrywc\\Debug\\cmTC_978ba.exe" /INCREMENTAL /ILK:"cmTC_978ba.dir\\Debug\\cmTC_978ba.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-9rrywc/Debug/cmTC_978ba.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-9rrywc/Debug/cmTC_978ba.lib" /MACHINE:X64  /machine:x64 cmTC_978ba.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_978ba.vcxproj -> C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9rrywc\\Debug\\cmTC_978ba.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_978ba.dir\\Debug\\cmTC_978ba.tlog\\unsuccessfulbuild".
+          Touching "cmTC_978ba.dir\\Debug\\cmTC_978ba.tlog\\cmTC_978ba.lastbuildstate".
+        Done Building Project "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9rrywc\\cmTC_978ba.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.53
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35217.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "external/glfw-3.2.1/CMakeLists.txt:82 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-286ktr"
+      binary: "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-286ktr"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_MODULE_PATH: "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/external/glfw-3.2.1/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-286ktr'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_87be3.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.23+b0019275e for .NET Framework
+        Build started 4/12/2025 6:06:08 ΞΌΞΌ.
+        
+        Project "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-286ktr\\cmTC_87be3.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_87be3.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-286ktr\\Debug\\".
+          Creating directory "cmTC_87be3.dir\\Debug\\cmTC_87be3.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_87be3.dir\\Debug\\cmTC_87be3.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_87be3.dir\\Debug\\cmTC_87be3.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_87be3.dir\\Debug\\\\" /Fd"cmTC_87be3.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-286ktr\\src.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35217 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_87be3.dir\\Debug\\\\" /Fd"cmTC_87be3.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-286ktr\\src.c"
+          src.c
+        C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-286ktr\\src.c(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-286ktr\\cmTC_87be3.vcxproj]
+        Done Building Project "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-286ktr\\cmTC_87be3.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-286ktr\\cmTC_87be3.vcxproj" (default target) (1) ->
+        (ClCompile target) -> 
+          C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-286ktr\\src.c(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-286ktr\\cmTC_87be3.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.35
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CheckLibraryExists.cmake:78 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindThreads.cmake:175 (_threads_check_lib)"
+      - "external/glfw-3.2.1/CMakeLists.txt:82 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-7e4xv4"
+      binary: "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-7e4xv4"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_MODULE_PATH: "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/external/glfw-3.2.1/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-7e4xv4'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_edc09.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.23+b0019275e for .NET Framework
+        Build started 4/12/2025 6:06:08 ΞΌΞΌ.
+        
+        Project "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7e4xv4\\cmTC_edc09.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_edc09.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7e4xv4\\Debug\\".
+          Creating directory "cmTC_edc09.dir\\Debug\\cmTC_edc09.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_edc09.dir\\Debug\\cmTC_edc09.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_edc09.dir\\Debug\\cmTC_edc09.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_edc09.dir\\Debug\\\\" /Fd"cmTC_edc09.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7e4xv4\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35217 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_edc09.dir\\Debug\\\\" /Fd"cmTC_edc09.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7e4xv4\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7e4xv4\\Debug\\cmTC_edc09.exe" /INCREMENTAL /ILK:"cmTC_edc09.dir\\Debug\\cmTC_edc09.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-7e4xv4/Debug/cmTC_edc09.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-7e4xv4/Debug/cmTC_edc09.lib" /MACHINE:X64  /machine:x64 cmTC_edc09.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7e4xv4\\cmTC_edc09.vcxproj]
+        Done Building Project "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7e4xv4\\cmTC_edc09.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7e4xv4\\cmTC_edc09.vcxproj" (default target) (1) ->
+        (Link target) -> 
+          LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7e4xv4\\cmTC_edc09.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.44
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CheckLibraryExists.cmake:78 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindThreads.cmake:176 (_threads_check_lib)"
+      - "external/glfw-3.2.1/CMakeLists.txt:82 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-i0fjw7"
+      binary: "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-i0fjw7"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_MODULE_PATH: "C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/external/glfw-3.2.1/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-i0fjw7'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_aa6ba.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.23+b0019275e for .NET Framework
+        Build started 4/12/2025 6:06:09 ΞΌΞΌ.
+        
+        Project "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0fjw7\\cmTC_aa6ba.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_aa6ba.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0fjw7\\Debug\\".
+          Creating directory "cmTC_aa6ba.dir\\Debug\\cmTC_aa6ba.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_aa6ba.dir\\Debug\\cmTC_aa6ba.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_aa6ba.dir\\Debug\\cmTC_aa6ba.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_aa6ba.dir\\Debug\\\\" /Fd"cmTC_aa6ba.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0fjw7\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35217 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_aa6ba.dir\\Debug\\\\" /Fd"cmTC_aa6ba.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0fjw7\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0fjw7\\Debug\\cmTC_aa6ba.exe" /INCREMENTAL /ILK:"cmTC_aa6ba.dir\\Debug\\cmTC_aa6ba.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-i0fjw7/Debug/cmTC_aa6ba.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Nektarios/Documents/Graphics Lab/Ergasia/lab7/ergasia/build/CMakeFiles/CMakeScratch/TryCompile-i0fjw7/Debug/cmTC_aa6ba.lib" /MACHINE:X64  /machine:x64 cmTC_aa6ba.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0fjw7\\cmTC_aa6ba.vcxproj]
+        Done Building Project "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0fjw7\\cmTC_aa6ba.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0fjw7\\cmTC_aa6ba.vcxproj" (default target) (1) ->
+        (Link target) -> 
+          LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\Users\\Nektarios\\Documents\\Graphics Lab\\Ergasia\\lab7\\ergasia\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0fjw7\\cmTC_aa6ba.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.44
+        
+      exitCode: 1
+...

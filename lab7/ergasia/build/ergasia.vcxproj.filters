@@ -1,0 +1,131 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\RigidBody.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Cube.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Sphere.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Box.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\MassSpringDamper.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Collision.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Volcano.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\util.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\shader.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\camera.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\model.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\texture.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\RigidBody.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Cube.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Sphere.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Box.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\MassSpringDamper.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Collision.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\Volcano.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\util.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\shader.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\camera.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\model.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\common\texture.h">
+      <Filter>common</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\StandardShading.fragmentshader">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\StandardShading.vertexshader">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\Depth.fragmentshader">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\Depth.vertexshader">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\Skybox.fragmentshader">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\Skybox.vertexshader">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\ShadowMapping.fragmentshader">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\ShadowMapping.vertexshader">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\PostProcess.vertexshader">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="C:\Users\Nektarios\Documents\Graphics Lab\Ergasia\lab7\ergasia\ergasia\shaders\PostProcess.fragmentshader">
+      <Filter>shaders</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{4C65FCE5-07F5-30F0-BD24-AA146D3B5920}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{A573412A-E917-3B1E-B624-AC5A0E93B46F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common">
+      <UniqueIdentifier>{3CBD7A6A-4C3B-332F-9994-E0211A9468D6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders">
+      <UniqueIdentifier>{7268E5F5-1DBF-3DC2-99DA-A967E3F68C4D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
